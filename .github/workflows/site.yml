@@ -90,5 +90,5 @@ jobs:
           fi
           gh release create "$VERSION" blockora-website.zip \
             --target "$GITHUB_SHA" \
-            --title "BLOCKORA web sitesi $VERSION" \
+            --title "King Block web sitesi $VERSION" \
             --generate-notes

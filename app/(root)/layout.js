@@ -4,10 +4,10 @@ import '../globals.css';
 import { pageMeta } from '@/lib/site';
 
 export const metadata = {
-  ...pageMeta('en', '/', 'BLOCKORA', 'BLOCKORA block puzzle game. Türkçe / English.'),
+  ...pageMeta('en', '/', 'King Block', 'King Block, a neon block puzzle set in space. Türkçe / English.'),
   alternates: undefined
 };
-export const viewport = { themeColor: '#0E0F26', colorScheme: 'dark' };
+export const viewport = { themeColor: '#030714', colorScheme: 'dark' };
 
 export default function RootLayout({ children }) {
   return (

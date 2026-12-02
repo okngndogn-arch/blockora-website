@@ -6,7 +6,7 @@ import { SITE, pageMeta } from '@/lib/site';
 export async function generateMetadata({ params }) {
   const { lang } = await params;
   const c = t(lang).support;
-  return pageMeta(lang, '/support/', `${c.title} · BLOCKORA`, c.description);
+  return pageMeta(lang, '/support/', `${c.title} · ${SITE.name}`, c.description);
 }
 
 export default async function Support({ params }) {

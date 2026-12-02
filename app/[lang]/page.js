@@ -34,7 +34,7 @@ export default async function Home({ params }) {
             </dl>
           </div>
           <figure className="hero-shot">
-            <img src={asset('/shots/multi-hook.webp')} alt={c.heroAlt} width="432" height="768" />
+            <img src={asset('/shots/supernova.webp')} alt={c.heroAlt} width="432" height="768" />
           </figure>
         </section>
 

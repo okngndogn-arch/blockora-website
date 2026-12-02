@@ -1,4 +1,5 @@
 import BlockMark from '@/components/BlockMark';
+import Wordmark from '@/components/Wordmark';
 import { basePath } from '@/lib/site';
 
 // Statik sitede sunucu yonlendirmesi yok: tarayici dili Turkce ise /tr/, degilse /en/.
@@ -10,7 +11,7 @@ export default function Root() {
     <main className="chooser">
       <script dangerouslySetInnerHTML={{ __html: script }} />
       <BlockMark size={96} />
-      <h1>BLOCKORA</h1>
+      <h1><Wordmark /></h1>
       <p>
         <a href={`${basePath}/tr/`} lang="tr" hrefLang="tr">Türkçe</a>
         <a href={`${basePath}/en/`} lang="en" hrefLang="en">English</a>

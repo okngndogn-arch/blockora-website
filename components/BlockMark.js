@@ -1,18 +1,15 @@
-// Oyun logosundaki blok dizisi (ust 5, alt 3 kare). Dekoratif.
-const TOP = ['#FF5D73', '#FF9A3C', '#FFD23F', '#22C7D6', '#FF6BC8'];
-const BOTTOM = [['#3DDC84', 0], ['#4D7CFF', 3], ['#9B6BFF', 4]];
+import { asset } from '@/lib/site';
 
+// Uygulama ikonu (altin tac + 3x3 neon blok). Dekoratif; yaninda her zaman yazili ad var.
 export default function BlockMark({ size = 28 }) {
-  const c = size / 5;
-  const g = c * 0.12;
   return (
-    <svg width={size} height={c * 2} viewBox={`0 0 ${size} ${c * 2}`} aria-hidden="true" focusable="false">
-      {TOP.map((fill, i) => (
-        <rect key={fill} x={i * c + g / 2} y={g / 2} width={c - g} height={c - g} rx={c * 0.2} fill={fill} />
-      ))}
-      {BOTTOM.map(([fill, i]) => (
-        <rect key={fill} x={i * c + g / 2} y={c + g / 2} width={c - g} height={c - g} rx={c * 0.2} fill={fill} />
-      ))}
-    </svg>
+    <img
+      className="brand-mark"
+      src={asset(size > 64 ? '/icon-192.png' : '/icon-64.png')}
+      width={size}
+      height={size}
+      alt=""
+      aria-hidden="true"
+    />
   );
 }

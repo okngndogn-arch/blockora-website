@@ -5,7 +5,7 @@ import BlockMark from '@/components/BlockMark';
 import { CONTENT } from '@/lib/content';
 import { basePath } from '@/lib/site';
 
-export const metadata = { title: '404 · BLOCKORA' };
+export const metadata = { title: '404 · King Block' };
 
 // GitHub Pages bu sayfayi bilinmeyen her adres icin 404.html olarak sunar. Iki dil birlikte.
 export default function GlobalNotFound() {

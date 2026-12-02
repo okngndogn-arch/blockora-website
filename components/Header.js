@@ -1,5 +1,6 @@
 import Link from 'next/link';
 import BlockMark from './BlockMark';
+import Wordmark from './Wordmark';
 import { t } from '@/lib/content';
 
 // path: dil onekinden sonraki yol ('/', '/privacy/', '/support/')
@@ -14,9 +15,9 @@ export default function Header({ lang, path = '/' }) {
     <header className="site-header">
       <a className="skip" href="#main">{c.nav.skip}</a>
       <div className="wrap header-row">
-        <Link href={`/${lang}/`} className="brand" aria-label={`BLOCKORA, ${c.nav.home}`}>
-          <BlockMark size={30} />
-          <span>BLOCKORA</span>
+        <Link href={`/${lang}/`} className="brand" aria-label={`King Block, ${c.nav.home}`}>
+          <BlockMark size={36} />
+          <Wordmark />
         </Link>
         <nav aria-label={c.nav.menu} className="nav">
           {items.map(([href, label]) => (

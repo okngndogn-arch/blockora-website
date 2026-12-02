@@ -1,6 +1,6 @@
-# BLOCKORA web sitesi
+# King Block web sitesi
 
-BLOCKORA blok bulmaca oyununun tanıtım, gizlilik ve destek sayfaları. Next.js statik çıktı (`out/`), GitHub Pages'te yayınlanır. Bütün metinler Türkçe ve İngilizce.
+King Block (eski adıyla BLOCKORA) neon blok bulmaca oyununun tanıtım, gizlilik ve destek sayfaları. Next.js statik çıktı (`out/`), GitHub Pages'te yayınlanır. Bütün metinler Türkçe ve İngilizce.
 
 | Sayfa | Türkçe | English |
 |---|---|---|
