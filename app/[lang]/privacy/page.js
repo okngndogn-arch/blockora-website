@@ -6,7 +6,7 @@ import { SITE, pageMeta } from '@/lib/site';
 export async function generateMetadata({ params }) {
   const { lang } = await params;
   const c = t(lang).privacy;
-  return pageMeta(lang, '/privacy/', `${c.title} · BLOCKORA`, c.description);
+  return pageMeta(lang, '/privacy/', `${c.title} · ${SITE.name}`, c.description);
 }
 
 const formatDate = (lang, iso) =>
@@ -21,7 +21,7 @@ export default async function Privacy({ params }) {
       <main id="main" className="wrap doc">
         <h1>{c.title}</h1>
         <p className="meta">
-          {c.updated}: <time dateTime={SITE.policyDate}>{formatDate(lang, SITE.policyDate)}</time> · BLOCKORA {SITE.appVersion} · {SITE.androidPackage}
+          {c.updated}: <time dateTime={SITE.policyDate}>{formatDate(lang, SITE.policyDate)}</time> · {SITE.name} {SITE.appVersion} · {SITE.androidPackage}
         </p>
         <p className="lead">{c.intro}</p>
         <nav className="toc" aria-label={c.title}>

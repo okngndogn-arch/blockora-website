@@ -7,7 +7,7 @@ import { LANGS } from '@/lib/site';
 
 export const dynamicParams = false;
 export const generateStaticParams = () => LANGS.map((lang) => ({ lang }));
-export const viewport = { themeColor: '#0E0F26', colorScheme: 'dark' };
+export const viewport = { themeColor: '#030714', colorScheme: 'dark' };
 
 export default async function LangLayout({ children, params }) {
   const { lang } = await params;
