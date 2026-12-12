@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>King Block'u indir</title>
+<meta name="robots" content="noindex">
+<meta name="description" content="King Block: Neon Bulmaca. Ücretsiz, internetsiz de oynanır.">
+<link rel="icon" href="../icon-64.png">
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; height: 100%; }
+  body {
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: radial-gradient(circle at 50% 20%, #3a1d6e 0%, #140a2e 60%, #0a0518 100%);
+    color: #fff;
+    display: flex; align-items: center; justify-content: center;
+    padding: 24px; text-align: center;
+  }
+  .kart { max-width: 360px; width: 100%; }
+  img { width: 112px; height: 112px; border-radius: 26px; box-shadow: 0 0 40px rgba(170, 90, 255, .55); }
+  h1 { font-size: 26px; margin: 20px 0 6px; }
+  p { margin: 0 0 24px; color: #d6c8ff; line-height: 1.45; }
+  .buton {
+    display: block; width: 100%; padding: 16px; border-radius: 14px;
+    background: linear-gradient(90deg, #ffcc33, #ff9f1a); color: #1b0d33;
+    font-size: 18px; font-weight: 700; text-decoration: none;
+  }
+  .kucuk { margin-top: 18px; font-size: 13px; color: #a998d8; }
+  .kucuk a { color: #d6c8ff; }
+  .gizli { display: none; }
+</style>
+</head>
+<body>
+  <main class="kart">
+    <img src="../icon-192.png" alt="King Block simgesi">
+    <h1>King Block</h1>
+    <p>Neon Bulmaca. Ücretsiz, internetsiz de oynanır.</p>
+    <a id="indir" class="buton" href="https://play.google.com/store/apps/details?id=com.blockora.game&amp;referrer=utm_source%3Dinstagram%26utm_medium%3Dbio">Google Play'den indir</a>
+    <div id="android-not" class="kucuk">Google Play açılmazsa sağ üstteki ⋯ menüsünden <b>Tarayıcıda aç</b>'ı seç.</div>
+    <div id="ios-not" class="kucuk gizli">King Block şimdilik sadece Android'de var.</div>
+  </main>
+<script>
+  (function () {
+    var paket = 'com.blockora.game';
+    var referrer = 'utm_source%3Dinstagram%26utm_medium%3Dbio';
+    var web = 'https://play.google.com/store/apps/details?id=' + paket + '&referrer=' + referrer;
+    var ua = navigator.userAgent || '';
+    var android = /Android/i.test(ua);
+    var ios = /iPhone|iPad|iPod/i.test(ua);
+    var buton = document.getElementById('indir');
+
+    if (ios) {
+      document.getElementById('ios-not').className = 'kucuk';
+      document.getElementById('android-not').className = 'kucuk gizli';
+      return;
+    }
+    if (!android) return;
+
+    // Android: Play Store uygulamasını doğrudan açan bağlantı.
+    // Instagram'ın kendi tarayıcısında da çalışır; açılamazsa web sayfasına düşer.
+    var intent = 'intent://details?id=' + paket + '&referrer=' + referrer +
+      '#Intent;scheme=market;package=com.android.vending;' +
+      'S.browser_fallback_url=' + encodeURIComponent(web) + ';end';
+    buton.href = intent;
+    window.location.href = intent;
+  })();
+</script>
+</body>
+</html>
